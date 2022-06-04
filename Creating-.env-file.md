@@ -12,6 +12,7 @@ STACKOVERFLOW_API_URL=https://api.stackexchange.com/2.3
 STACKOVERFLOW_USER={stact overflow user}  
 GITHUB_USER={github user}  
 GITHUB_KEY={github api key}  
+SENTRY_DNS={sentry dns}  
 
 ### `.env.development`
 
@@ -21,3 +22,4 @@ STACKOVERFLOW_API_URL=https://api.stackexchange.com/2.3
 STACKOVERFLOW_USER={stact overflow user}  
 GITHUB_USER={github user}  
 GITHUB_KEY={github api key}  
+SENTRY_DNS={sentry dns}  
