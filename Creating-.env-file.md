@@ -21,5 +21,3 @@ STACKOVERFLOW_API_URL=https://api.stackexchange.com/2.3
 STACKOVERFLOW_USER={stact overflow user}  
 GITHUB_USER={github user}  
 GITHUB_KEY={github api key}  
-
-\* to generate API key create account on go https://rapidapi.com/
